@@ -19,6 +19,8 @@ Add dependency on `Flekto_Postcode` module:
 </config>
 ```
 
+Add configuration for mixins:
+
 `view/frontend/requirejs-config.js`:
 
 ```javascript
@@ -41,7 +43,9 @@ var config = {
 };
 ```
 
-`view/frontend/web/js/form/element`:
+Add mixin files:
+
+`view/frontend/web/js/form/element/postcode-mixin.js`:
 
 ```javascript
 define([], function () {
