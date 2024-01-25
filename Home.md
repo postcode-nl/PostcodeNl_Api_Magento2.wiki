@@ -23,20 +23,21 @@ Add dependency on `Flekto_Postcode` module:
 
 ```javascript
 var config = {
-	"config": {
-		"mixins": {
+    "config": {
+        "mixins": {
+            // NB: Change PostcodeEu_PostcodeRangeValidation to the name of your module.
             'Magento_Ui/js/lib/validation/validator': {
                 'PostcodeEu_PostcodeRangeValidation/js/validation/validator-mixin-nl': true,
                 'PostcodeEu_PostcodeRangeValidation/js/validation/validator-mixin-intl': true,
             },
-			"Flekto_Postcode/js/form/element/postcode": {
-				"PostcodeEu_PostcodeRangeValidation/js/form/element/postcode-mixin": true
-			},
-			"Flekto_Postcode/js/form/element/address-autofill-intl": {
-				"PostcodeEu_PostcodeRangeValidation/js/form/element/address-autofill-intl-mixin": true
-			},
-		},
-	},
+            "Flekto_Postcode/js/form/element/postcode": {
+                "PostcodeEu_PostcodeRangeValidation/js/form/element/postcode-mixin": true
+            },
+            "Flekto_Postcode/js/form/element/address-autofill-intl": {
+                "PostcodeEu_PostcodeRangeValidation/js/form/element/address-autofill-intl-mixin": true
+            },
+        },
+    },
 };
 ```
 
