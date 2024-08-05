@@ -208,3 +208,5 @@ Go to Stores -> Configuration -> Sales -> OneStepCheckout and make sure the foll
 2. The option "Explode address rows" option is set to "no".
 
 After that, you will probably want to apply some custom CSS to display the fields correctly. You may set the region field to hidden.
+
+Tip: to label the individual street inputs, don't use the "Explode address rows" option. Instead, reveal the already existing labels using CSS.
