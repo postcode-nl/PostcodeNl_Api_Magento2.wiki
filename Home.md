@@ -216,4 +216,5 @@ define([
       3. address_autofill_nl.house_number_select
       4. address_autofill_intl
       5. address_autofill_formatted_output
-   3. Optional: you may need to apply some custom CSS to display the fields correctly. You may set the region field to hidden.
+   3. Make sure the 'Explode address rows' option is set to 'no' for the billing **and** shipping fields.
+   4. Optional: you may need to apply some custom CSS to display the fields correctly. You may set the region field to hidden.
